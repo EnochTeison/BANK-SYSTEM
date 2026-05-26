@@ -1,0 +1,7 @@
+Customer ID : 123553
+Customer Name: Enoch Teison Buabeng
+Address : P.O.BOX MD 5, ACCRA
+
+Account No: 124236765856
+Account Name : Enoch Teison Buabeng
+Account Type : Current
